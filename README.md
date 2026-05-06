@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AudioSteg — Advanced Audio Steganography
 
 **Production-grade, desktop-capable** audio steganography tool for embedding and extracting Fernet-encrypted messages in WAV audio files using multiple steganography algorithms, steganalysis, and automated reporting.
@@ -83,3 +84,6 @@ Generated at runtime:
   deterministic per password but independent of the encryption salt.
 - PBKDF2 with 480 000 iterations provides strong resistance against brute-force
   attacks (OWASP 2023 recommendation).
+=======
+# AudioSteg-main
+>>>>>>> 0db647cf798f203f512fc5341f42774c89380206
